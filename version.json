@@ -1,0 +1,7 @@
+{
+  "versionCode": 2041,
+  "versionName": "0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/drthebrain/fangbuch-web/updates/fangbuch.apk",
+  "notes": "Neue Version der Widget-Anbindung (home_widget 0.11). Bitte das Beißindex-Widget im Blick behalten.",
+  "sha256": "05fd091f0b6d444a8037cfb4545812c1f4b938c791fe8359ae7f29918ec0fd81"
+}
